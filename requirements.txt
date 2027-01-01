@@ -1,0 +1,12 @@
+numpy==1.26.4
+transformers==4.51.3
+safetensors
+accelerate
+sentencepiece
+scipy
+Pillow
+einops
+yacs
+matplotlib
+transforms3d
+tensorboard
